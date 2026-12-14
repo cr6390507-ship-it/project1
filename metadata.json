@@ -1,0 +1,8 @@
+{
+  "name": "Remix IT Department Management System",
+  "description": "Bilingual Arabic/English academic management system for an Information Technology department covering courses, faculty members, students, section offerings, and printable academic rosters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
